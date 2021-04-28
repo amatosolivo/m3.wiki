@@ -1,0 +1,1 @@
+# Peculiaridades de la interfaz grafica
