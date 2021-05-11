@@ -16,3 +16,8 @@
 - Diagrama de Clases
   Representacion visual de las clases necesarias, se suelen usar tarjetas CRC
 
+### REQUERIMIENTOS
+* Requerimientos funcionales: Lo que hace, caracteristicas/Capacidades
+* Requerimientos no funcionales: Otras cosas, Ayuda, Aspectos Legales, Rendimiento, Soporte, Seguridad
+
+
